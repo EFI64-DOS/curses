@@ -253,7 +253,7 @@ void PDC_flushinp(void) {
 }
 
 void PDC_set_keyboard_binary(bool on) {
-    (void)on;
+    edos_tty_raw(on);
 }
 
 void PDC_napms(int ms) {
