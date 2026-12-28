@@ -16,7 +16,7 @@ CMake fetches the revision pinned in [CMakeLists.txt](CMakeLists.txt) into the i
 
 ## License
 
-Original EFI64-DOS contributions use [GPL-2.0-only](LICENSE).
+Original EFI64-DOS contributions use [GPL-2.0-only OR GPL-3.0-or-later](LICENSE).
 
 [Bill-Gray/PDCursesMod at 6a51cb8](https://github.com/Bill-Gray/PDCursesMod/tree/6a51cb8eb44263412709b038b0b60dc91c7d87eb) · public domain core
 
