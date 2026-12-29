@@ -1,4 +1,8 @@
-# EFI64-DOS PDCursesMod backend
+# Deprecated EFI64-DOS PDCursesMod backend
+
+This repository is archived for older EFI64-DOS builds. Use [EFI64-DOS/ncurses](https://github.com/EFI64-DOS/ncurses) and link `EFI64DOS::ncurses` or `-lncurses` for new builds. Recompile applications against the matching header and archive.
+
+## Historical build instructions
 
 Provides the [ANSI terminal adapter](src/pdc_efi64dos.c) and the `EFI64DOS::pdcurses` SDK target. Build `CURSES.EXE` in the combined workspace for a native example.
 
